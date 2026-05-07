@@ -1,0 +1,12 @@
+{
+  "name": "gha-service-containers-lab",
+  "version": "1.0.0",
+  "description": "Integration tests for GitHub Actions service containers lab",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  }
+}
